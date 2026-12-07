@@ -7,10 +7,10 @@ Microsoft Certified: Azure Developer Associate (AZ-204) and Azure Data Scientist
 
 > Both repositories are private.
 
-### [KambioMatch](https://kambiomatch.com) — crypto exchange comparison platform (pre-launch)
-Bilingual (ES/EN) platform comparing 22 exchanges across 66 countries by fees, licences and availability.
-Next.js App Router with Partial Prerendering, 590 static pages, Lighthouse mobile scores of 94–100, and 209 unit + 65 end-to-end tests.
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `Prisma` `Vitest` `Playwright` `Vercel`
+### [KambioMatch](https://kambiomatch.com) — crypto exchange comparison platform (live)
+Bilingual (ES/EN) platform comparing 23 exchanges across 66 countries by fees, licences, availability and deposit methods, with every data point linked to its official source. Next.js App
+Router with about 700 static SEO pages, Lighthouse mobile scores of 94–100, an AI assistant built on the Claude API and an AI news pipeline for Telegram; ~400 unit + 87 end-to-end tests.
+`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Supabase` `Prisma` `Claude API` `Vitest` `Playwright` `Vercel`
 
 ### [BallFunds](https://fondeo-deportivo.vercel.app) — funded-account evaluation platform for simulated sports betting (pre-launch)
 Full-stack product with Stripe payments, role-based authentication with 2FA, an audit log, a rules-based risk engine, an OpenAI support assistant and 1,100+ automated tests.
